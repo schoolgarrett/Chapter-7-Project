@@ -24,5 +24,11 @@
     <Text Include="CorrectAnswers.txt">
       <Filter>Source Files</Filter>
     </Text>
+    <Text Include="..\..\..\Downloads\WorldSeriesWinners.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+    <Text Include="..\..\..\Downloads\Teams.txt">
+      <Filter>Source Files</Filter>
+    </Text>
   </ItemGroup>
 </Project>
